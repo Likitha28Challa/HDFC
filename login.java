@@ -58,3 +58,4 @@ public class LoginPage extends JFrame implements ActionListener {
         SwingUtilities.invokeLater(LoginPage::new);
     }
 }
+// Azure developer update
